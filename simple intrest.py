@@ -1,0 +1,5 @@
+P = float(input("enter principal amount"))
+R = float(input("enter rate of interest"))
+T = float(input("enter time in months"))
+simpleintrest = (P*R*T/100)
+print("simpleintrest",simpleintrest)
